@@ -31,4 +31,3 @@ for i, char in enumerate(instructions, start=1):
         print("Part 2:", i)
         break
 
-#dont know why there's a "*新" appeared
