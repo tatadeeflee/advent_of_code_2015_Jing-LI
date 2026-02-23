@@ -26,7 +26,6 @@ for i, char in enumerate(instructions, start=1):
         floor += 1
     elif char == ')':
         floor -= 1
-
     if floor == -1:
         print("Part 2:", i)
         break
